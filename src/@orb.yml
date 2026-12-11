@@ -1,6 +1,8 @@
 version: 2.1
 
 description: >
+  Starting a new config? Use the `setup-rust` Function to install the Rust toolchain: run `circleci function get setup-rust`, or use `get_function` on the CircleCI MCP server. This orb is still maintained for existing pipelines.
+
   Easily test, build, run and validate your Rust applications on CircleCI!
 
 display:
